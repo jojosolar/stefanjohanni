@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172c3c">
+  <title>Stefanjohanni — Seite an Seite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261225">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Stefanjohanni Home">Stefanjohanni</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#music">Musik</a>
+      <a href="#insel">Norderney</a>
+      <a href="#about">Über uns</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/artist-photo.png" alt="Leuchtturm und Meerblick durch ein regennasses Fenster">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Die neue Musik <span>— jetzt erhältlich</span></p>
+        <h1 id="hero-title">SEITE AN<br>SEITE</h1>
+        <a class="listen-button" href="#music">
+          <span class="play-icon" aria-hidden="true">▶</span>
+          <span>Jetzt anhören</span>
+        </a>
+      </div>
+      <div class="hero-index" aria-hidden="true">01 / 04</div>
+    </section>
+
+    <section class="music-section" id="music">
+      <div class="section-heading">
+        <p class="eyebrow">Neueste Veröffentlichung</p>
+        <h2>Musik</h2>
+      </div>
+
+      <div class="release">
+        <div class="cover">
+          <img src="assets/artist-photo.png" alt="Seite an Seite Cover">
+          <button class="cover-play" type="button" aria-label="Seite an Seite abspielen">
+            <span class="cover-play-icon">▶</span>
+          </button>
+        </div>
+        <div class="release-info">
+          <div class="release-meta">
+            <span>Single · 2026</span>
+            <span>9 Titel</span>
+          </div>
+          <h3>Musikkatalog</h3>
+          <p>Alle veröffentlichten Titel und Mixe auf einen Blick – inspiriert von Norderney und dem Leben am Meer.</p>
+          <ol class="tracklist">
+            <li class="active" data-track="Seite an Seite" data-url="https://www.youtube.com/watch?v=SmzZAdzuBrM">
+              <button type="button"><span class="track-number">01</span><span class="track-name">Seite an Seite</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Ich will zur Insel" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Ich+will+zur+Insel">
+              <button type="button"><span class="track-number">02</span><span class="track-name">Ich will zur Insel</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Norderney Mein Glück" data-url="https://www.youtube.com/watch?v=Pb1-G5Jkeeg&list=OLAK5uy_nQSvufHfAPbWigLRj7KY-S2yYebA1tZb8">
+              <button type="button"><span class="track-number">03</span><span class="track-name">Norderney Mein Glück</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Norderney Mein Glück (Club Mix)" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Norderney+Mein+Glück+Club+Mix">
+              <button type="button"><span class="track-number">04</span><span class="track-name">Norderney Mein Glück (Club Mix)</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Alle gleich" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Alle+gleich">
+              <button type="button"><span class="track-number">05</span><span class="track-name">Alle gleich</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Rote Blumen" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Rote+Blumen">
+              <button type="button"><span class="track-number">06</span><span class="track-name">Rote Blumen</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Red Flower" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Red+Flower">
+              <button type="button"><span class="track-number">07</span><span class="track-name">Red Flower</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Weihnachten auf Norderney" data-cover="assets/weihnachten-auf-norderney.png" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Weihnachten+auf+Norderney">
+              <button type="button"><span class="track-number">08</span><span class="track-name"><img class="track-art" src="assets/weihnachten-auf-norderney.png" alt="">Weihnachten auf Norderney</span><span class="track-duration">▶</span></button>
+            </li>
+            <li data-track="Zur rechten Zeit" data-cover="assets/zur-rechten-zeit.png" data-url="https://www.youtube.com/results?search_query=Stefan+Johanni+Zur+rechten+Zeit">
+              <button type="button"><span class="track-number">09</span><span class="track-name"><img class="track-art" src="assets/zur-rechten-zeit.png" alt="">Zur rechten Zeit</span><span class="track-duration">▶</span></button>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="island-section" id="insel">
+      <div class="section-heading">
+        <p class="eyebrow">Meine Heimat</p>
+        <h2>Norderney</h2>
+      </div>
+      <div class="island-gallery">
+        <figure class="island-photo">
+          <img src="assets/footer-lighthouse.png" alt="Der Leuchtturm von Norderney auf der Düne">
+          <figcaption><span>Weit sichtbar</span><strong>Der Leuchtturm</strong></figcaption>
+        </figure>
+        <figure class="island-photo">
+          <img src="assets/artist-photo.png" alt="Blick durch ein regennasses Fenster auf Leuchtturm und Nordsee">
+          <figcaption><span>Inselmomente</span><strong>Meer und Abendlicht</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image">
+        <img src="assets/footer-lighthouse.png" alt="Leuchtturm auf einer Düne unter blauem Himmel">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">Über uns – Stefan Johanni und seine Musik</p>
+        <blockquote>„Meine Lieder erzählen von Menschen, die mir wichtig sind, von Erinnerungen und von Nächten, in denen man beim Tanzen die Zeit vergisst.“</blockquote>
+        <div class="bio">
+          <p>Moin, ich bin Stefan Johanni. Ich bin auf Norderney geboren und hier zu Hause. Wenn ich über die Insel schreibe, kommen mir zuerst die kleinen Dinge in den Sinn: der Wind am Strand, eine Fahrt mit dem Fahrrad durch die Dünen oder das Licht des Leuchtturms am Abend.</p>
+          <p>Bevor ich meine eigene Musik veröffentlicht habe, war das Radio ein wichtiger Teil meines Lebens. Ich habe auf Norderney den <strong>SWS Sturmwellensender</strong> mitgegründet. Ein besonderes Kapitel begann im Frühjahr 2020 mit <strong>„Ich will zur Insel“</strong>. Mein Bruder und ich haben den Text gemeinsam geschrieben, beide gesungen und im April das Musikvideo veröffentlicht. Im Juni kam der NDR für eine Reportage über das Lied auf die Insel. 2026 durfte ich es mit dem Norderneyer Herrenclub Dünenrose beim Karneval in Langenfeld live singen.</p>
+
+          <h3>Meine Lieder und ihre Geschichten</h3>
+          <p><strong>„Norderney Mein Glück“</strong> ist mein Lied über das Gefühl, auf der Insel zu Hause zu sein. Im <strong>„Norderney Mein Glück (Club Mix)“</strong> bekommt dieselbe Liebeserklärung an meine Heimat einen Rhythmus für die Tanzfläche.</p>
+          <p><strong>„Seite an Seite“</strong> habe ich für meine Frau geschrieben. Der Song handelt davon, wie viel es bedeutet, jemanden an seiner Seite zu haben und gemeinsam durchs Leben zu gehen. <strong>„Alle gleich“</strong> blickt auf das Zusammenleben. Darin geht es um Freiheit und darum, dass jeder Mensch den gleichen Respekt verdient.</p>
+          <p>Bei <strong>„Rote Blumen“</strong> und <strong>„Red Flower“</strong> steht ein Bild im Mittelpunkt, das mir beim Schreiben gefallen hat: rote Blumen im Regen. Die beiden Titel zeigen die ruhigere, nachdenkliche Seite meiner Musik. In <strong>„Weihnachten auf Norderney“</strong> wird es winterlich. Der Tannenbaum auf dem Kurplatz, der Strand und der Leuchtturm gehören für mich zu einem Weihnachtslied, das nur hier spielen könnte. Auch davon gibt es einen <strong>Remix</strong>.</p>
+          <p><strong>„Zur rechten Zeit“</strong> hat seinen Platz spät am Abend. Der Song verbindet trockene Sprüche mit einem treibenden Beat und dem Gefühl, dass die Nacht noch lange dauern darf. Der <strong>Deep Dance Mix</strong> greift diese Stimmung mit einem weicheren Groove auf.</p>
+          <p>Seit 2026 arbeite ich eigenständig als Musikproduzent und Liedtexter. Auf dieser Seite findest du meine Songs und erfährst, welche Orte, Menschen und Erlebnisse mich beim Schreiben inspiriert haben.</p>
+          <p>Viel Spaß beim Reinhören!</p>
+          <p class="signature">Stefan Johanni</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top">Stefanjohanni</a>
+    <div class="socials">
+      <a href="https://www.youtube.com/watch?v=Pb1-G5Jkeeg&list=OLAK5uy_nQSvufHfAPbWigLRj7KY-S2yYebA1tZb8" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://open.spotify.com/search/seite%20an%20seite" target="_blank" rel="noopener noreferrer">Spotify</a>
+      <a href="https://music.apple.com/de/album/seite-an-seite-single/6835945795" target="_blank" rel="noopener noreferrer">Apple Music</a>
+    </div>
+    <p>© 2026 Stefanjohanni</p>
+  </footer>
+
+  <div class="platform-modal" role="dialog" aria-modal="true" aria-labelledby="platform-modal-title" aria-hidden="true">
+    <button class="modal-backdrop" type="button" aria-label="Musik-Auswahl schließen"></button>
+    <div class="modal-panel">
+      <img class="modal-cover" src="assets/artist-photo.png" alt="">
+      <div class="modal-content">
+        <button class="modal-close" type="button" aria-label="Schließen">×</button>
+        <p class="eyebrow">Jetzt anhören</p>
+        <h2 id="platform-modal-title">Seite an Seite</h2>
+        <div class="modal-platforms">
+          <a class="spotify-link" href="#" target="_blank" rel="noopener noreferrer">
+            <span>Spotify</span><strong>↗</strong>
+          </a>
+          <a class="youtube-link" href="#" target="_blank" rel="noopener noreferrer">
+            <span>YouTube</span><strong>↗</strong>
+          </a>
+          <a class="apple-link" href="#" target="_blank" rel="noopener noreferrer">
+            <span>Apple Music</span><strong>↗</strong>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=20261225"></script>
+</body>
+</html>
