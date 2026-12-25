@@ -72,5 +72,5 @@ document.querySelectorAll(".tracklist li").forEach((track) => {
 });
 
 document.querySelector(".cover-play").addEventListener("click", () => {
-  openPlatformModal("Seite an Seite", "https://www.youtube.com/watch?v=SmzZAdzuBrM", "assets/seite-an-seite.png");
+  openPlatformModal("Seite an Seite", "https://www.youtube.com/watch?v=SmzZAdzuBrM", "assets/seite-an-seite-cover.svg");
 });

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1944" height="809" viewBox="0 0 1944 809">
+  <image href="seite-an-seite.png" width="1944" height="809" preserveAspectRatio="none"/>
+  <defs>
+    <linearGradient id="coverShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081521" stop-opacity="0"/>
+      <stop offset="1" stop-color="#081521" stop-opacity=".88"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="3"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".45"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect y="590" width="1944" height="219" fill="url(#coverShade)"/>
+  <text x="972" y="774" fill="#fff6e8" font-family="DejaVu Serif, Georgia, serif" font-size="68" font-style="italic" letter-spacing="1" text-anchor="middle" filter="url(#softShadow)">Seite an Seite</text>
+</svg>
