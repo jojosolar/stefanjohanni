@@ -220,7 +220,7 @@ a:focus-visible, button:focus-visible {
 .island-section { padding: 110px 4.5vw; background: #e9eee9; }
 .island-section .section-heading { border: 0; }
 .island-section .section-heading .eyebrow { color: #3d8588; }
-.island-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.island-gallery { display: grid; grid-template-columns: 1fr; gap: 24px; }
 .island-photo {
   position: relative;
   min-width: 0;
