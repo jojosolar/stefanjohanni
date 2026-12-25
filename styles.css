@@ -99,12 +99,13 @@ a:focus-visible, button:focus-visible {
 }
 .eyebrow span { opacity: .6; }
 .hero h1 {
-  margin: 0 0 30px;
+  margin: 0 0 16px;
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(48px, 6vw, 88px);
-  line-height: .78;
-  letter-spacing: -.075em;
+  font-size: clamp(30px, 3.2vw, 46px);
+  line-height: 1;
+  letter-spacing: -.055em;
   text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(0,0,0,.4);
 }
 .listen-button {
   display: inline-flex;
@@ -418,7 +419,7 @@ footer p { justify-self: end; }
   .menu-button { display: block; z-index: 2; }
   .hero { height: 780px; min-height: 680px; }
   .hero-content { left: 20px; bottom: 54px; }
-  .hero h1 { font-size: clamp(42px, 13vw, 60px); }
+  .hero h1 { font-size: clamp(28px, 7vw, 36px); }
   .hero-index { display: none; }
   .music-section, .island-section, .about-section { padding: 78px 20px; }
   .section-heading { margin-bottom: 34px; }
@@ -437,7 +438,7 @@ footer p { justify-self: end; }
 
 @media (max-width: 480px) {
   .hero-media img { object-position: 58% center; }
-  .hero h1 { font-size: 42px; }
+  .hero h1 { font-size: 30px; }
   .cover-play { width: 64px; height: 64px; }
   .about-image { height: 390px; }
 }
