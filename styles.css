@@ -101,7 +101,7 @@ a:focus-visible, button:focus-visible {
 .hero h1 {
   margin: 0 0 30px;
   font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(76px, 10.5vw, 158px);
+  font-size: clamp(68px, 8.5vw, 128px);
   line-height: .78;
   letter-spacing: -.075em;
   text-transform: uppercase;
@@ -109,15 +109,15 @@ a:focus-visible, button:focus-visible {
 .listen-button {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
-  height: 52px;
-  padding: 0 24px 0 8px;
+  gap: 11px;
+  height: 44px;
+  padding: 0 19px 0 7px;
   background: var(--acid);
   color: var(--ink);
   border-radius: 6px;
   text-transform: uppercase;
   font-family: "DM Mono", monospace;
-  font-size: 11px;
+  font-size: 10px;
   letter-spacing: .08em;
   box-shadow: 0 8px 26px rgba(0,0,0,.18);
   transition: transform .2s, background .2s, box-shadow .2s;
@@ -126,8 +126,8 @@ a:focus-visible, button:focus-visible {
 .play-icon {
   display: grid;
   place-items: center;
-  width: 36px;
-  height: 36px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   background: var(--ink);
   color: white;
@@ -407,7 +407,7 @@ footer p { justify-self: end; }
   .menu-button { display: block; z-index: 2; }
   .hero { height: 780px; min-height: 680px; }
   .hero-content { left: 20px; bottom: 54px; }
-  .hero h1 { font-size: clamp(68px, 23vw, 110px); }
+  .hero h1 { font-size: clamp(58px, 19vw, 92px); }
   .hero-index { display: none; }
   .music-section, .island-section, .about-section { padding: 78px 20px; }
   .section-heading { margin-bottom: 34px; }
@@ -426,7 +426,7 @@ footer p { justify-self: end; }
 
 @media (max-width: 480px) {
   .hero-media img { object-position: 58% center; }
-  .hero h1 { font-size: 68px; }
+  .hero h1 { font-size: 58px; }
   .cover-play { width: 64px; height: 64px; }
   .about-image { height: 390px; }
 }
